@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1115" />
+  <title>Mona AI</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🌙</span>
+      <div>
+        <h1>Mona AI</h1>
+        <small>তোমার ব্যক্তিগত সহকারী</small>
+      </div>
+    </div>
+    <div class="actions">
+      <select id="langSelect" title="Language">
+        <option value="bn-BD">বাংলা</option>
+        <option value="en-US">English</option>
+      </select>
+      <button id="clearBtn" class="icon-btn" title="Clear chat">🗑️</button>
+    </div>
+  </header>
+
+  <section class="quick-actions" id="quickActions">
+    <!-- Rendered by JS -->
+  </section>
+
+  <main id="chat" class="chat">
+    <div class="empty-state" id="emptyState">
+      <div class="empty-emoji">🌙</div>
+      <h2>হেই মোনা!</h2>
+      <p>কীভাবে সাহায্য করতে পারি? Talk or type below.</p>
+    </div>
+  </main>
+
+  <footer class="composer">
+    <textarea id="input" rows="1" placeholder="Type a message… (or press mic 🎤)"></textarea>
+    <button id="micBtn" class="mic-btn" title="Speak">🎤</button>
+    <button id="sendBtn" class="send-btn" title="Send">➤</button>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+        </html>
